@@ -60,7 +60,7 @@ Email: <k.okumura1201@gmail.com>
 :::
 
 ::: {.paper}
-### Dynamic Oligopoly and Innovation [PDF](files/papers/oligopoly.pdf){.paper-link}
+### Dynamic Oligopoly and Innovation [PDF](files/papers/oligopoly.pdf){.paper-link} [Slides](files/slides/oligopoly_slides.pdf){.paper-link} {#dynamic-oligopoly-and-innovation-pdf}
 
 <p class="paper-meta">With <a href="https://hopenhayn.weebly.com/">Hugo Hopenhayn</a>.</p>
 
